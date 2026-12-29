@@ -1,0 +1,12 @@
+structure,core_ms,studio_ms,total_ms,curves_lib,n_helices,n_pairs,form,n_quartets,n_imotif,n_modified,n_kinks,writhe_Wr,mean_delta_U_kBT,n_non_harmonic,cdi_rows
+1aoi_nucleosome.pdb,8998.3,2467.0,11468.6,standard_b.lib,1,146,B-form,0,0,0,2,-0.4893,3.022,3,18
+1bna.pdb,720.3,72.1,857.1,standard_b.lib,1,12,B-form,0,0,0,1,0.0041,2.188,0,18
+1tc3_complex.pdb,1199.0,105.5,1306.2,standard_b.lib,1,19,B-like,0,0,0,1,0.0685,2.448,1,18
+355d.pdb,944.8,66.4,1013.0,standard_b.lib,1,12,B-form,0,0,0,0,0.0082,2.452,0,18
+1A1F_b_c.pdb,760.0,69.7,831.5,standard_b.lib,1,10,B-form,0,0,0,0,0.0115,2.475,0,18
+1EHZ.cif,1779.7,290.9,2073.4,standard_b.lib,2,30,A-form,0,0,14,0,0.1433,3.305,1,18
+1KF1.cif,105.2,207.7,315.4,standard_b.lib,0,0,non-duplex / motif,3,0,0,0,0.0,,0,0
+fiber_A-DNA_18bp.pdb,1144.7,102.1,1247.9,standard_b.lib,1,18,A-form,0,0,0,0,0.2764,0.208,0,18
+fiber_TAT_triplex.pdb,1014.5,67.4,1084.1,standard_b.lib,2,20,A-form,0,0,0,0,0.0289,0.0,0,18
+fiber_Z-DNA_20bp.pdb,1382.9,116.3,1502.2,standard_b.lib,1,20,Z-form (left-handed),0,0,0,0,0.4151,1.794,0,18
+fiber_polyI_quadruplex.pdb,307.8,46.0,356.5,standard_b.lib,0,0,non-duplex / motif,10,0,40,0,0.0,,0,0

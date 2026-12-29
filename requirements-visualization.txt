@@ -1,0 +1,7 @@
+# Optional high-end molecular graphics stack for NASTr.
+# Install after requirements.txt. PyVista uses VTK as its rendering backend.
+pyvista>=0.44,<0.47
+vtk>=9.3,<10
+rdkit>=2024.3
+svgwrite>=1.4.3,<2
+scipy>=1.11
